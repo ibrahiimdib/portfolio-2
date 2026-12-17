@@ -1,0 +1,346 @@
+body {
+    background-color: #F4F3EF;
+    font-family: "Inter", sans-serif;
+}
+
+
+.page {
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    grid-template-columns: 1fr;
+    grid-template-rows: 2;
+    grid-template-areas:
+        "intro"
+        "about";
+
+    background-color: white;
+    margin: 3rem;
+    padding: 02rem;
+    border-radius: 4rem;
+    max-width: 90%;
+}
+
+
+#intro {
+    display: grid;
+
+
+    justify-items: center;
+    text-align: center;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    grid-template-areas:
+        "box-1 "
+        "divider-1"
+        "box-2"
+        "divider-2"
+        "box-3";
+    row-gap: 2rem;
+
+
+
+}
+
+.intro-avatar img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: -20px 8px 20px #F4F3EF;
+    border-color: #F4F3EF;
+    border-width: 4px;
+    border-style: solid;
+    transition: transform 0.2s ease;
+
+
+
+}
+
+.intro-avatar img:hover {
+    transform: scale(1.03);
+}
+
+.divider {
+    width: calc(100% - 4rem);
+    /* stops 2rem from left and right */
+    margin: 0.5rem auto;
+    border: none;
+    border-top: 1px solid rgba(0, 0, 0, 0.08);
+    justify-self: stretch;
+
+}
+
+h1 {
+    display: flex;
+    margin-top: 0px;
+    padding-left: 0px;
+    max-width: 21ch;
+    justify-self: center;
+    align-self: center;
+
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-top: 0;
+    padding-top: 0;
+    font-size: clamp(1.8rem, 7vw, 3rem);
+}
+
+h2 {
+    display: flex;
+    margin-top: 0px;
+    padding-left: 0px;
+    max-width: 21ch;
+    justify-self: center;
+    align-self: center;
+
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-top: 0;
+    padding-top: 0;
+    font-size: clamp(1.8rem, 7vw, 2rem);
+
+}
+
+h3 {
+    display: flex;
+    margin-top: 0px;
+    padding-left: 0px;
+    max-width: 21ch;
+    justify-self: center;
+    align-self: center;
+
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    margin-top: 0;
+    padding-top: 0;
+    font-size: clamp(1.8rem, 7vw, 2rem);
+}
+
+p {
+    display: block;
+    max-width: 55ch;
+    justify-self: center;
+    align-self: center;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+#intro .intro-photos {
+    display: flex;
+    align-content: center;
+    justify-content: center;
+
+
+
+
+
+}
+
+#intro .intro-photos img {
+    width: 32%;
+    height: auto;
+    max-width: 300px;
+    max-height: 300px;
+    border-radius: 5%;
+    margin-left: -5%;
+    transition: 0.3s ease 0s;
+    transition: transform 0.3s ease;
+
+}
+
+#intro .intro-photos img:first-child {
+    transform: rotate(-5deg) translateY(-10px);
+
+}
+
+#intro .intro-photos img:first-child:hover {
+    transform: rotate(-8deg) translateY(-12px) scale(1.1);
+}
+
+#intro .intro-photos img:nth-child(2) {
+    transform: rotate(3deg) translateY(10px);
+
+}
+
+#intro .intro-photos img:nth-child(2):hover {
+    transform: rotate(5deg) translateY(10px) scale(1.05);
+
+}
+
+#intro .intro-photos img:nth-child(3) {
+    transform: rotate(-2deg) translateY(3px);
+
+}
+
+#intro .intro-photos img:nth-child(3):hover {
+    transform: rotate(3deg) translateY(4px) scale(1.09);
+
+}
+
+
+
+
+#about {
+    margin-top: 5rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 300px));
+    text-align: center;
+    justify-content: center;
+
+    grid-template-areas:
+        "title title title"
+        "divider-3 divider-3 divider-3"
+        "hobbies languages skills"
+        "hobbies languages skills";
+
+    gap: 1.5em;
+    padding: 1.5rem;
+}
+
+.about-languages,
+.about-skills,
+.about-hobbies {
+    background-color: #252525;
+    color: floralwhite;
+    border-radius: 1.5rem;
+    padding: 1rem;
+    border: 2px solid floralwhite;
+    width: 01fr;
+    transition: transform 0.2s ease
+}
+
+.about-hobbies:hover {
+    transform: translateY(-5px) scale(1.14);
+}
+
+.about-languages:hover {
+    transform: translateY(-5px) scale(1.14);
+
+}
+
+.about-skills:hover {
+    transform: translateY(-5px) scale(1.14);
+}
+
+#about ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#about li {
+    width: 100%;
+    padding: 20pxs;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 0.4rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    color: floralwhite;
+}
+
+
+
+#links {
+    margin-top: 5rem;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 300px));
+    justify-content: center;
+    text-align: center;
+
+    grid-template-areas:
+        "links-title links-title"
+        "divider-4 divider-4"
+        "github linkedin";
+     height: minmax(0,600px);
+
+    gap: 1.5em;
+    padding: 1.5rem;
+}
+
+#links .links {
+    display: contents;
+}
+
+#links .github,
+#links .linkedin {
+    display: block;
+    background-color: #252525;
+    color: floralwhite;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 1rem;
+    border-radius: 999px;
+    border: 2px solid floralwhite;
+    transition: transform 0.2s ease;
+}
+
+#links .github:hover,
+#links .linkedin:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+
+
+@media (max-width: 700px) {
+
+    .page {
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    #about {
+        grid-template-columns: minmax(0, 90%);
+        grid-template-areas:
+            "title"
+            "divider-3"
+            "hobbies"
+            "languages"
+            "skills";
+        align-items: center;
+        justify-content: center;
+    }
+
+    #intro .intro-photos {
+        width: 100%;
+        justify-content: flex-start;
+        gap: 1rem;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        padding: 2rem 17.5vw;
+        box-sizing: border-box;
+        scrollbar-width: none;
+    }
+
+    #intro .intro-photos::-webkit-scrollbar {
+        display: none;
+    }
+
+    #intro .intro-photos img {
+        flex: 0 0 65vw;
+        width: 65vw;
+        max-width: none;
+        max-height: none;
+        margin-left: 0;
+        scroll-snap-align: center;
+    }
+     #links {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "links-title"
+            "divider-4"
+            "github"
+            "linkedin";
+    }
+}
